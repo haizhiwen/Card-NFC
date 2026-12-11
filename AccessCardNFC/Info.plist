@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NFCReaderUsageDescription</key>
+	<string>需要 NFC 权限来读取门禁卡信息，以及将信息写入可写的 NFC 标签</string>
+	<key>CFBundleDisplayName</key>
+	<string>门禁卡包</string>
+	<key>UILaunchScreen</key>
+	<dict/>
+</dict>
+</plist>
