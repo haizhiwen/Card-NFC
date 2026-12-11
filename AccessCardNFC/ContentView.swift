@@ -437,11 +437,71 @@ struct InfoView: View {
                     """)
 
                     InfoBlock(title: "安全提示", detail: "门禁卡信息仅存储在本地设备，不会上传。请勿将卡片信息分享给他人。")
+
+                    VStack(alignment: .leading, spacing: 8) {
+                        Label("法律条款", systemImage: "doc.text")
+                            .font(.headline)
+
+                        NavigationLink {
+                            LegalDocumentView(title: "隐私政策", fileName: "PrivacyPolicy")
+                        } label: {
+                            HStack {
+                                Text("隐私政策")
+                                Spacer()
+                                Image(systemName: "chevron.right")
+                                    .foregroundColor(.secondary)
+                                    .font(.caption)
+                            }
+                            .padding()
+                            .background(Color(.secondarySystemBackground))
+                            .cornerRadius(10)
+                        }
+
+                        NavigationLink {
+                            LegalDocumentView(title: "用户协议", fileName: "TermsOfUse")
+                        } label: {
+                            HStack {
+                                Text("用户协议")
+                                Spacer()
+                                Image(systemName: "chevron.right")
+                                    .foregroundColor(.secondary)
+                                    .font(.caption)
+                            }
+                            .padding()
+                            .background(Color(.secondarySystemBackground))
+                            .cornerRadius(10)
+                        }
+                    }
                 }
                 .padding()
             }
             .navigationTitle("说明")
         }
+    }
+}
+
+struct LegalDocumentView: View {
+    let title: String
+    let fileName: String
+
+    private var content: String {
+        guard let url = Bundle.main.url(forResource: fileName, withExtension: "md"),
+              let text = try? String(contentsOf: url, encoding: .utf8) else {
+            return "文档加载失败"
+        }
+        return text
+    }
+
+    var body: some View {
+        ScrollView {
+            Text(content)
+                .font(.system(.body, design: .default))
+                .textSelection(.enabled)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding()
+        }
+        .navigationTitle(title)
+        .navigationBarTitleDisplayMode(.inline)
     }
 }
 

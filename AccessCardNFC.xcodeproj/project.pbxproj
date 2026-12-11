@@ -12,6 +12,8 @@
 		A00100000000000000000004 /* NFCReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000004 /* NFCReader.swift */; };
 		A00100000000000000000005 /* NFCTagWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000005 /* NFCTagWriter.swift */; };
 		A00100000000000000000006 /* AccessCardNFCApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000006 /* AccessCardNFCApp.swift */; };
+		A00100000000000000000009 /* PrivacyPolicy.md in Resources */ = {isa = PBXBuildFile; fileRef = A0020000000000000000000C /* PrivacyPolicy.md */; };
+		A0010000000000000000000A /* TermsOfUse.md in Resources */ = {isa = PBXBuildFile; fileRef = A0020000000000000000000D /* TermsOfUse.md */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -23,6 +25,8 @@
 		A00200000000000000000008 /* AccessCardNFC.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AccessCardNFC.entitlements; sourceTree = "<group>"; };
 		A00200000000000000000009 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		A0020000000000000000000A /* AccessCardNFC.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AccessCardNFC.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A0020000000000000000000C /* PrivacyPolicy.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = PrivacyPolicy.md; sourceTree = "<group>"; };
+		A0020000000000000000000D /* TermsOfUse.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = TermsOfUse.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -40,6 +44,7 @@
 			isa = PBXGroup;
 			children = (
 				A00300000000000000000002 /* AccessCardNFC */,
+				A00300000000000000000004 /* Legal */,
 				A00300000000000000000003 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -64,6 +69,15 @@
 				A0020000000000000000000A /* AccessCardNFC.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		A00300000000000000000004 /* Legal */ = {
+			isa = PBXGroup;
+			children = (
+				A0020000000000000000000C /* PrivacyPolicy.md */,
+				A0020000000000000000000D /* TermsOfUse.md */,
+			);
+			path = Legal;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -124,6 +138,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A00100000000000000000009 /* PrivacyPolicy.md in Resources */,
+				A0010000000000000000000A /* TermsOfUse.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

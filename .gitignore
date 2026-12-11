@@ -1,0 +1,33 @@
+# Xcode
+build/
+DerivedData/
+*.egg-info
+
+# Xcode 用户数据
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+
+# 构建产物
+*.app
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Swift Package Manager
+.build/
+Package.resolved
+
+# CocoaPods（如使用）
+Pods/
+
+# 其他
+*.swp
+*.lock
