@@ -30,7 +30,7 @@ final class NFCReader: NSObject, ObservableObject {
         remainingSeconds = 30
 
         guard let newSession = NFCTagReaderSession(
-            pollingOption: [.iso14443, .iso15693, .iso18092],
+            pollingOption: .iso14443,
             delegate: self,
             queue: .main
         ) else {
@@ -90,7 +90,7 @@ extension NFCReader: NFCTagReaderSessionDelegate {
                 self.errorMessage = "读取超时（30 秒），请重试"
                 self.statusMessage = "读取超时"
             case 2:
-                self.errorMessage = "NFC 权限不足（Missing required entitlement）。请在 Xcode → Signing & Capabilities 中确认已添加 'NFC Tag Reading'，且 Apple Developer 账号为付费账号，然后卸载 App 重新安装"
+                self.errorMessage = "NFC 权限不足，请在 Signing & Capabilities 中确认已添加 NFC Tag Reading"
                 self.statusMessage = "读取失败"
             case 203:
                 self.errorMessage = "NFC 系统繁忙，请稍后重试"

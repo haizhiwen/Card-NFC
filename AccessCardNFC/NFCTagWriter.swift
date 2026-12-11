@@ -28,7 +28,7 @@ final class NFCTagWriter: NSObject, ObservableObject {
         writeSucceeded = false
         statusMessage = "请将可写 NFC 标签贴近手机背面"
         session = NFCTagReaderSession(
-            pollingOption: [.iso14443, .iso15693, .iso18092],
+            pollingOption: .iso14443,
             delegate: self,
             queue: .main
         )
